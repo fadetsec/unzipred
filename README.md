@@ -1,72 +1,93 @@
 # BENGAWAN EAGLE 1976
 
-\<p align="center">   \<strong>From Bengawan Land to Super Elja.\</strong>   \<br>   A digital identity of Bengawan Eagle 1976. \</p>
+**Dari Tanah Bengawan untuk Super Elja.**
 
-\<p align="center">   \<a href="[https://bengawan-eagle-1976.vercel.app/](https://bengawan-eagle-1976.vercel.app/)">Live Website\</a>   •   \<a href="[https://github.com/fadetsec/unzipred](https://github.com/fadetsec/unzipred)">GitHub Repository\</a> \</p>
+Website resmi komunitas Bengawan Eagle 1976 sebagai ruang digital untuk memperkenalkan identitas, sejarah, kegiatan, dan dokumentasi komunitas.
+
+🌐 **Website:** https://bengawan-eagle-1976.vercel.app/
+
+📂 **Repository:** https://github.com/fadetsec/unzipred
 
 ---
 
-## Overview
+## Tentang Proyek
 
-Bengawan Eagle 1976 is a community website representing the identity, history, values, and activities of Bengawan Eagle 1976, a PSS Sleman supporter community based in Surakarta, Indonesia.
+Bengawan Eagle 1976 merupakan komunitas pendukung PSS Sleman yang berasal dari Surakarta, Jawa Tengah.
 
-The website serves as a digital platform to showcase the community's identity, documentation, and stories.
+Website ini dikembangkan sebagai media informasi dan representasi digital komunitas, sekaligus menjadi tempat untuk mengabadikan perjalanan, nilai, aktivitas, dan solidaritas antaranggota.
 
-## Live Preview
+## Pratinjau Website
 
-**Website:** [https://bengawan-eagle-1976.vercel.app/](https://bengawan-eagle-1976.vercel.app/)
+Kunjungi website melalui tautan berikut:
 
-## Project Structure
+**https://bengawan-eagle-1976.vercel.app/**
+
+## Struktur Direktori
 
 ```text
 unzipred/
-│
-├── css/       # Stylesheets and visual styling
-├── html/      # HTML pages and website structure
-├── js/        # JavaScript functionality
-└── src/       # Source assets and supporting resources
-│
+├── css/
+├── html/
+├── js/
+├── src/
 └── README.md
 ```
 
-## Technologies
+## Teknologi yang Digunakan
 
-- HTML5
-- CSS3
-- JavaScript
-- Vercel (Deployment)
+- **HTML5** — Struktur halaman website.
+- **CSS3** — Pengaturan tampilan dan desain antarmuka.
+- **JavaScript** — Fungsionalitas dan interaksi website.
+- **Vercel** — Platform deployment dan hosting website.
 
-## Key Features
+## Fitur Website
 
-- Community identity and introduction
-- Community history and manifesto
-- News and activities
-- Photo documentation
-- Responsive web interface
-- Digital representation of Bengawan Eagle 1976
+- **Identitas Komunitas** — Memperkenalkan Bengawan Eagle 1976.
+- **Informasi dan Berita** — Menampilkan informasi, kegiatan, serta perkembangan komunitas.
+- **Manifesto Komunitas** — Memuat prinsip dan nilai yang menjadi pedoman komunitas.
+- **Dokumentasi** — Mengabadikan berbagai aktivitas, pertandingan, forum, dan perjalanan komunitas.
+- **Sejarah Komunitas** — Menampilkan perjalanan dan perkembangan Bengawan Eagle 1976.
+- **Media Sosial** — Menghubungkan pengunjung dengan kanal komunikasi komunitas.
+
+## Nilai dan Prinsip Komunitas
+
+1. Cinta PSS Selalu
+2. Aktif dalam Berkomunitas
+3. Bertanggung Jawab
+4. Paham Manifesto BCS
+5. Gelem Direpoti
+6. Ora Baperan
 
 ## Deployment
 
-This project is deployed using Vercel.
+Website ini dipublikasikan menggunakan Vercel.
 
-Visit the live website:
+**Tautan Website:** https://bengawan-eagle-1976.vercel.app/
 
-[https://bengawan-eagle-1976.vercel.app/](https://bengawan-eagle-1976.vercel.app/)
+---
 
-## Credits
+## Tentang Komunitas
+
+| Informasi | Keterangan |
+|---|---|
+| Nama | Bengawan Eagle 1976 |
+| Tahun Berdiri | 2022 |
+| Asal | Surakarta, Jawa Tengah |
+| Komunitas | BCS x PSS |
+| Klub Dukungan | PSS Sleman |
+
+---
+
+## Kredit
 
 **BENGAWAN EAGLE 1976**
 
 EST. 2022
 
-From Surakarta, with loyalty to PSS Sleman.
+Dari Surakarta, dengan loyalitas untuk PSS Sleman.
 
 **ALE!**
 
 ---
 
-\<p align="center">
-&#x20; Made with passion for the community.
-&#x20; \<br>
-&#x20; © 2026 Bengawan Eagle 1976
-\</p>
+© 2026 Bengawan Eagle 1976. Seluruh hak cipta dilindungi.
