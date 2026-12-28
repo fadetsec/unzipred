@@ -1,4 +1,4 @@
-# BENGAWAN EAGLE 1976
+# WEBSITE STATIS BENGAWAN EAGLE 1976
 
 **Dari Tanah Bengawan untuk Super Elja.**
 
